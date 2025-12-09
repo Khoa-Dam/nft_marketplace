@@ -1,0 +1,16 @@
+[package]
+name = "vendor_nft"
+version = "1.0.0"
+authors = []
+
+[addresses]
+vendor_nft = "b08955cebadc6fdf09ad6ea07cd70b1b474bed73c2d19cd71f645491d8596bde"
+
+[dev-addresses]
+
+[dependencies.CedraFramework]
+git = "https://github.com/cedra-labs/cedra-framework.git"
+rev = "mainnet"
+subdir = "cedra-framework"
+
+[dev-dependencies]
