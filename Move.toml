@@ -13,4 +13,9 @@ git = "https://github.com/cedra-labs/cedra-framework.git"
 rev = "mainnet"
 subdir = "cedra-framework"
 
+[dependencies.CedraTokenObjects]
+git = "https://github.com/cedra-labs/cedra-framework.git"
+rev = "mainnet"
+subdir = "cedra-token-objects"
+
 [dev-dependencies]

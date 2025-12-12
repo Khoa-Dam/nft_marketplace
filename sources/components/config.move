@@ -1,13 +1,15 @@
 module vendor_nft::Config {
     use std::signer;
     use std::vector;
-    use std::account;
+    use cedra_framework::account;
     use std::event;
 
     // friend vendor_nft::LaunchpadEdition;
     // friend vendor_nft::LaunchpadDrop;
     friend vendor_nft::Listings;
     friend vendor_nft::Bids;
+    friend vendor_nft::LaunchpadEdition;
+    
     /// Cau hinh global cho toan san
     struct GlobalConfig has key {
         /// Admin co quyen doi fee, token payment...

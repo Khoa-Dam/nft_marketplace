@@ -64,6 +64,7 @@ module vendor_nft::LaunchpadTypes {
 
     public fun get_view_id(view: &PhaseView): u64 { view.id }
     public fun get_view_status(view: &PhaseView): u8 { view.status }
+    public fun get_view_price(view: &PhaseView): u64 { view.price }
 
     /// Tao 1 Phase moi tu tham so (dung trong LaunchpadEdition / LaunchpadDrop)
     public fun new_phase(
@@ -177,4 +178,10 @@ module vendor_nft::LaunchpadTypes {
     public fun phase_status_live(): u8 { PHASE_STATUS_LIVE }
     public fun phase_status_ended(): u8 { PHASE_STATUS_ENDED }
     public fun phase_status_paused(): u8 { PHASE_STATUS_PAUSED }
+
+    // Getters for LaunchpadEdition
+    public fun get_price(p: &Phase): u64 { p.price }
+    public fun get_max_total_mint(p: &Phase): u64 { p.max_total_mint }
+    public fun get_minted(p: &Phase): u64 { p.minted }
+    public fun is_whitelist_only(p: &Phase): bool { p.whitelist_only }
 }
